@@ -36,21 +36,13 @@ To answer the question _**"2. What are the favorite features of the users?"**_, 
 
 To evaluate the user preferences between the "Walking Points" and "Map" features, an A/B test was conducted focusing on the front-end interface of these two functionalities. The test involved 20 participants, 10 for each feature, who were exposed to both the original and redesigned interfaces. Post-experiment interviews revealed mixed but insightful feedback. Users who tested the "Find Lost Property" feature commented that the new interface was "more intuitive" and "easier to navigate," although one user mentioned that "the color scheme could be less distracting." On the other hand, participants who interacted with the "Map" feature had varying opinions; some found the new design to be "more user-friendly," while others felt it was "a bit cluttered" and "preferred the old layout." Overall, 7 out of 10 users preferred the new "Find Lost Property" design, whereas the "Map" feature had a more divided response with 5 out of 10 users favoring the new design. These results indicate a generally positive reception for the redesigned "Find Lost Property" interface, while the "Map" feature may require further refinements.
 
-**Old design Walking Points**
-
-![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/a6fc88c9-f74f-4e5a-bc89-888c6626a401)
-
-**New design Walking Points**
-
-![Screenshot from 2023-10-03 19-28-16](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/83716628-6da7-4edf-9b79-27e7369fddff)
-
 **_Note: The implementation of "View 2" will not be included in this sprint due to data inconsistencies that have been identified. Our team is actively working on resolving these issues and improving the feature. We are committed to delivering a refined version of "View 2" in a future sprint. Thank you for your understanding as we strive for quality and accuracy in our product._**
 
 ### 3. How much time does it take to register in the app?
 
 To answer the question _**"3. How much time does it take to register in the app?"**_, a time-tracking study was conducted with 10 participants. Five users were instructed to register manually by filling out a form, while the other five used **Google Sign-In**. The time taken for each registration process was recorded in milliseconds. The updated results indicate that registering via Google Sign-In is faster, with times ranging from 2 to 4 seconds, compared to manual registration, which took between 2 to 6 seconds. 
 
-The average time to register app for both methods are :
+The average time to register the app for both methods is:
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/907e2226-8545-4e36-82a9-640c38208478)
 
@@ -76,8 +68,8 @@ Design B :
 
 # 2. Analytics pipeline (AP)
 
-# 3. Architectal design (AD)
-![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/dca85550-3e68-4c9c-82a8-25a0bcba5c3d)
+# 3. Architectural design (AD)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/dca85550-3e68-4c9c-82a8-25a0bcba5c3d)
 
 ![despliegue](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/8417b664-2137-4cd1-acd4-4d0d51bd7385)
 
