@@ -77,6 +77,7 @@ Design B :
 # 2. Analytics pipeline (AP)
 
 # 3. Architectal design (AD)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/dca85550-3e68-4c9c-82a8-25a0bcba5c3d)
 
 ![Imagen de WhatsApp 2023-10-03 a las 23 04 24_a22799cf](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d53e5577-ecc3-43eb-8a41-a6eaca1a0d82)
 
