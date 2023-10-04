@@ -7,7 +7,7 @@
 To answer the question "1. How long does it take for the user to specify the destination spot?" the command `./gradlew assembleRelease` was executed to create a release version of the Kotlin-based APK. This APK was then distributed to 10 users, who were instructed to search for their three most frequently visited locations using the app's search feature implemented in Kotlin. The time taken for each search was recorded and saved in the internal memory of each user's mobile device. Subsequently, these CSV files were manually retrieved from the devices, aggregated, and analyzed to produce the following graph. This approach provided both qualitative and quantitative insights into user behavior concerning search times for different locations when interacting with the Kotlin-based mobile app.
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/cf5a1958-f577-48ad-b831-fc9d389e9996)
-![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/f8c09196-2a4a-4eea-ac15-49ca4905db0a)
+
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/72769799/dbef0cc4-3cba-4ce7-acbb-5b59651a1865)
 
@@ -130,6 +130,7 @@ https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/6dc12729-
 To implement a functionality that allows to answer type 2 questions ,first we made so that if a user wanted more info he could select the event and access a details view of the event that contains 2 options , a button for inscription to the event and an interest button for later notification, this would allow us to see how the user interaction of the app influences the assistance of certain events.
 
 ![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ec9fdb8b-3b58-4cfe-ae44-bf2fa62dcbe9)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/f8c09196-2a4a-4eea-ac15-49ca4905db0a)
 ![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/90512c0c-334d-45bb-a0d0-a6a7e6e59e8f)
 
 
