@@ -135,6 +135,9 @@ To implement a functionality that allows to answer type 2 questions ,first we ma
 
 
 ### c. 1 functionality that is context aware: Tutors
+The context aware part of this feature is related to the ability of the user to filter in any way he wishes the existing Tutors according to his needs and in the future , depending of the student information only show what is relevant for him.
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/7e87f0bc-d6f7-41aa-9897-e936382d2f5c)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/6519a9fa-1af8-467d-9470-d27a2143ac5f)
 
 ### d. 1 functionality that is considered smart features: Energy efficient
 
