@@ -100,6 +100,10 @@ In this view, we can see the two main options when users access the app. On one 
 
 https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ba3a71-2144-4a6b-988c-cd9fc5bdd7b9
 
+
+https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/81b810f6-e71a-430d-bf91-ed6de0ce880c
+
+
 ## EventsFeed view 
 In this view, we enter the Events feed where a list of the closest Event are in display, these events can be filtered and with one particular event is selected it will send the used to a details view of the Event where the user can click a button to be sent to the inscription website or to mark the event as one of interest
 
