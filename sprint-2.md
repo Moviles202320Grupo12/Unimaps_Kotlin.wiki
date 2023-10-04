@@ -78,17 +78,15 @@ Design B :
 
 # 3. Architectal design (AD)
 
-
-
 The development team opted for an MVVM architecture style while creating the application due to the reusability of code components. ViewModel logic can be reused across different views, promoting code efficiency and reducing redundancy.
 
 In an MVVM architecture, it focuses on the separation of concerns and the organization of code components. However, events and data binding are important concepts that are often used in conjunction with MVVM to achieve the architecture's goals effectively.
 
 MVVM leverages data binding to establish a connection between the ViewModel and the View (UI). Data binding allows for automatic synchronization of data between the ViewModel and the View, eliminating the need for manual updates. When data in the ViewModel changes, it automatically reflects in the associated UI elements, and vice versa. This two-way data flow is crucial for keeping the UI in sync with the underlying data and maintaining a responsive user interface.
 
+Moreover, the architecture model chosen for this application is the Model-View-Controller (MVC) pattern. The MVC pattern is a well-established design paradigm that promotes a clear separation of concerns within the application's codebase.
 
-
-In the context of MVVM::
+In the context of MVVM:
 ![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/dca85550-3e68-4c9c-82a8-25a0bcba5c3d)
 
 ![despliegue](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/8417b664-2137-4cd1-acd4-4d0d51bd7385)
