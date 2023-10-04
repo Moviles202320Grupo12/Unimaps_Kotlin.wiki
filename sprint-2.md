@@ -125,6 +125,12 @@ https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/6dc12729-
 
 ### b. 1 functionality that answers type 2 questions: Events
 
+To implement a functionality that allows to answer type 2 questions ,first we made so that if a user wanted more info he could select the event and access a details view of the event that contains 2 options , a button for inscription to the event and an interest button for later notification, this would allow us to see how the user interaction of the app influences the assistance of certain events.
+
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ec9fdb8b-3b58-4cfe-ae44-bf2fa62dcbe9)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/90512c0c-334d-45bb-a0d0-a6a7e6e59e8f)
+
+
 ### c. 1 functionality that is context aware: Tutors
 
 ### d. 1 functionality that is considered smart features: Energy efficient
