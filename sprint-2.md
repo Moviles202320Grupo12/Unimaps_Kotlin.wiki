@@ -19,3 +19,8 @@
 ### e. 1 functionality that allows users authentication: Login
 
 ### f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
+
+
+# 5. Ethics component video 
+
+[Ethics component video](https://www.youtube.com/watch?v=cdnBozF6P4g&ab_channel=JuanPabloHidalgoGarcia)
