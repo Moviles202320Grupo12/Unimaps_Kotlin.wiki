@@ -11,9 +11,6 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 ### 1. What is the operating system of the devices on which the application is installed?
 
-![BQ - OS](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/8d71d0b7-e813-4ab2-bd52-e707cb0858da)
-
-
 ### 2. What is the average app usage time?
 
 
