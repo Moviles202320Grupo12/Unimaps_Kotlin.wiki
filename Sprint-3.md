@@ -26,7 +26,37 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ## Local storage strategies 🗄️
 
 
-## Multi-threading strategies 🧵
+## Multi-threading/Concurrency strategies 🧵
 
+### Corutines and asynchronous functions:
+
+* **Database Management:** To implement a concurrency strategy in the StuZone mobile app, we leverage **coroutines and asynchronous functions** in Kotlin for all Firebase database-related read and write operations. This approach is applied across several key features, including:
+
+* **Log-in Feature:** For the Log-In feature we used Coroutines to deal with concurrency, as we can see in the below image the code starts by initializing a CoroutineScope with the `Dispatchers.Main` context. This sets up a coroutine scope that allows to launch of coroutines on the main thread for Android UI operations.
+
+<img width="896" alt="Captura de pantalla 2023-11-02 a la(s) 2 36 14 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/0a1549c5-84e3-4e05-ac76-0b3feb28ba46">
+
+Inside the coroutine scope, a new coroutine is launched using the launch builder. This coroutine is responsible for running the asynchronous operation, specifically the verifyUserLogIn function.
+
+Within the launched coroutine, there's a call to the verifyUserLogIn function. This function connects to a database (Firestore) and performs an asynchronous query to verify user login credentials. This operation doesn't block the main thread because it's running in a coroutine on a different thread (Dispatchers.Main is for UI operations).
+
+* **Async Functions:** For the usage and management of asynchronous functions a package called `asynctasks` was created where all asynchronous functions were defined:
+
+<img width="205" alt="Captura de pantalla 2023-11-02 a la(s) 2 45 40 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/491c0235-bf21-47b9-999a-228370ad8600">
+
+As is possible to see in the image a Kotlin class called `DBAsyncTask` was created. This is the connection manager of the Firestore database. All write/read operations in this class are managed in an asynchronous way. For instance, for the Log-In feature:
+
+<img width="718" alt="Captura de pantalla 2023-11-02 a la(s) 2 47 52 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/949c2432-faef-4dce-b3b2-665c77f27bb5">
+
+The `verifyUserLogIn` function provided is an asynchronous function in Kotlin that connects to a database, specifically Firestore, to verify user login credentials. Let's break down how concurrency works in this function:
+
+1. The `verifyUserLogIn` function starts by declaring a mutable list dataSet to hold the result data, which will be a list of UserModel objects.
+2. It uses the try block to handle exceptions that might occur during the database operation.
+3. Inside the `try` block, the function makes an asynchronous database query using Firestore's Kotlin extension function `get().await()`. This is the point where concurrency is involved because the function initiates a non-blocking database query and continues to execute other code while waiting for the query result.
+4. Once the query result is available, it's stored in the `snapshot` variable. The function then checks if the snapshot is not empty, which means that at least one document matching the query criteria was found.
+
+Concurrency in this function is primarily focused on the database query part. The query is asynchronous, meaning **it doesn't block the execution of the function**. The function can continue executing other code while it waits for the query result. This is achieved using Kotlin's coroutines and the `await()` extension function, which allows writing asynchronous code in a more sequential and readable manner.
+
+By addressing this concurrency strategy of coroutines in Android, we can offload time-consuming operations from the main thread to keep our app responsive while providing a good user experience and avoiding any blocking of the main thread of the app.
 
 ## Caching strategies  📂
