@@ -36,9 +36,9 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 <img width="896" alt="Captura de pantalla 2023-11-02 a la(s) 2 36 14 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/0a1549c5-84e3-4e05-ac76-0b3feb28ba46">
 
-Inside the coroutine scope, a new coroutine is launched using the launch builder. This coroutine is responsible for running the asynchronous operation, specifically the verifyUserLogIn function.
+Inside the coroutine scope, a new coroutine is launched using the launch builder. This coroutine is responsible for running the asynchronous operation, specifically the `verifyUserLogIn` function.
 
-Within the launched coroutine, there's a call to the verifyUserLogIn function. This function connects to a database (Firestore) and performs an asynchronous query to verify user login credentials. This operation doesn't block the main thread because it's running in a coroutine on a different thread (Dispatchers.Main is for UI operations).
+Within the launched coroutine, there's a call to the verifyUserLogIn function. This function connects to a database (Firestore) and performs an asynchronous query to verify user login credentials. This operation doesn't block the main thread because it's running in a coroutine on a different thread (`Dispatchers.Main` is for UI operations).
 
 * **Async Functions:** For the usage and management of asynchronous functions a package called `asynctasks` was created where all asynchronous functions were defined:
 
