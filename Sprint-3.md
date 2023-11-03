@@ -17,6 +17,10 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ### 2. What is the average app usage time?
 
 ![Average-User](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/d4464561-5cf0-4b20-b63d-90767c1ad317)
+![Promedio](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/93a4e879-92bc-4404-b3c1-267415e02c9e)
+![Average-Month](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/2bc6bd2f-407b-41d5-875d-90e3cea3217e)
+
+
 
 
 
