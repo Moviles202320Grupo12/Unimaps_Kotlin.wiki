@@ -25,6 +25,17 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ## Eventual connectivity strategies 🌐
 
 
+### Map connectivity management: The map navigation and visualization features are disabled when there is no internet connection. Nevertheless, to avoid any connectivity antipatterns the app informs the user of this situation indicating that it is not possible to navigate and visualize the map without an internet connection and as soon the connection returns the map will be displayed again.
+
+> **Important note:** According to Google Maps Platform Service Specific Terms, is against Google policy to cache the whole Google maps and navigation. The only part of the Google Maps API the app can cache is certain geocoding results (and even then, only certain results, and only for a limited time). There is no way to cache the interactive maps on the app server. Source: [Google Maps Platform Service Specific Terms](https://cloud.google.com/maps-platform/terms/maps-service-terms/)
+
+**View of the map with internet connection:**
+
+<img width="364" alt="Captura de pantalla 2023-11-02 a la(s) 11 05 56 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/2a509ddf-5ee9-4152-aad2-7565ca31a42f">
+
+
+**View of the map without internet connection:**
+
 ## Local storage strategies 🗄️
 
 
