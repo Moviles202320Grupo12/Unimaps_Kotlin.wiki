@@ -91,20 +91,22 @@ A caching strategy is implemented to store and retrieve a list of events. The ca
 
 Here's a breakdown of the caching strategy in this code:
 
-1.saveEventsToCache(events: List<Event>): This function is responsible for saving the list of events to a text file in the app's cache directory. 
+1. saveEventsToCache(events: List<Event>): This function is responsible for saving the list of events to a text file in the app's cache directory. 
 
 ![SAVECACHE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/a409ed0f-d00e-449d-a397-2bd98bdd7d48)
 
 It does the following:
-       * Opens a file named "events_cache.txt" for writing in the cache directory.
+
+*        Opens a file named "events_cache.txt" for writing in the cache directory.
 *        Converts the list of events to a JSON format using the Gson library.
 *        Writes the JSON data to the cache file and closes the file.
 
-2. loadEventsFromCache(): This function is responsible for loading the list of events from the cache. 
+2.  loadEventsFromCache(): This function is responsible for loading the list of events from the cache. 
 ![LAODCACHE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/1e139bbe-9a68-4308-b363-623d2b0e6651)
 
 It does the following:
-       *  Attempts to open the "events_cache.txt" file in the cache directory for reading.
+
+*         Attempts to open the "events_cache.txt" file in the cache directory for reading.
 *         If the file exists, it reads the JSON data from the file.
 *         Converts the JSON data back into a list of events using the Gson library and a TypeToken.
 
