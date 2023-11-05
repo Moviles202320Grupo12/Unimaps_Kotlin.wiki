@@ -27,6 +27,9 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 ### 3. Which is the most used way to log in?
 
+![log in dist](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/75150266-fae1-4647-a78d-0e775e2c56d6)
+![log in counts](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/0715ccef-ab48-4680-9afb-da5d49709d0b)
+
 
 ### 4. How many coupons are claimed by users?
 
