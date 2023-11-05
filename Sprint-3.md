@@ -86,14 +86,14 @@ By addressing this concurrency strategy of coroutines in Android, we can offload
 
 ## Caching strategies  📂
 
-###Events Feed Cache:
+### Events Feed Cache:
 A caching strategy is implemented to store and retrieve a list of events. The caching strategy uses a text-based file in the app's cache directory to save and load the list of events.
 
 Here's a breakdown of the caching strategy in this code:
 
 1.saveEventsToCache(events: List<Event>): This function is responsible for saving the list of events to a text file in the app's cache directory. 
 
-![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/a409ed0f-d00e-449d-a397-2bd98bdd7d48)
+![SAVECACHE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/a409ed0f-d00e-449d-a397-2bd98bdd7d48)
 
 It does the following:
        * Opens a file named "events_cache.txt" for writing in the cache directory.
@@ -101,6 +101,7 @@ It does the following:
        *Writes the JSON data to the cache file and closes the file.
 
 2. loadEventsFromCache(): This function is responsible for loading the list of events from the cache. 
+![LAODCACHE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/1e139bbe-9a68-4308-b363-623d2b0e6651)
 
 It does the following:
        *  Attempts to open the "events_cache.txt" file in the cache directory for reading.
