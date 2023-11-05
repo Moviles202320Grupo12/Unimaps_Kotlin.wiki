@@ -85,3 +85,28 @@ Concurrency in this function is primarily focused on the database query part. Th
 By addressing this concurrency strategy of coroutines in Android, we can offload time-consuming operations from the main thread to keep our app responsive while providing a good user experience and avoiding any blocking of the main thread of the app.
 
 ## Caching strategies  📂
+
+###Events Feed Cache:
+A caching strategy is implemented to store and retrieve a list of events. The caching strategy uses a text-based file in the app's cache directory to save and load the list of events.
+
+Here's a breakdown of the caching strategy in this code:
+
+1.saveEventsToCache(events: List<Event>): This function is responsible for saving the list of events to a text file in the app's cache directory. 
+
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/a409ed0f-d00e-449d-a397-2bd98bdd7d48)
+
+It does the following:
+       * Opens a file named "events_cache.txt" for writing in the cache directory.
+       *Converts the list of events to a JSON format using the Gson library.
+       *Writes the JSON data to the cache file and closes the file.
+
+2. loadEventsFromCache(): This function is responsible for loading the list of events from the cache. 
+
+It does the following:
+       *  Attempts to open the "events_cache.txt" file in the cache directory for reading.
+       *  If the file exists, it reads the JSON data from the file.
+       *  Converts the JSON data back into a list of events using the Gson library and a TypeToken.
+
+The purpose of this caching strategy is to store the list of events locally on the device for offline use. When the app is launched or when there is no internet connectivity, the code attempts to load the events from the cache. If the cache file doesn't exist or there is an issue with reading it, the app displays a message indicating that there is no internet and that the events will be loaded when internet connectivity is available.
+
+This approach is useful for improving app performance and ensuring that users can access event data even when they are not connected to the internet. It's a common strategy for mobile apps that need to handle offline scenarios. The code uses the Gson library for JSON serialization and deserialization of event data.
