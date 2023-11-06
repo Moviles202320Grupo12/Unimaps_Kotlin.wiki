@@ -13,7 +13,7 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 To determine the operating system version, the following steps are followed: 
 
-1. **The OS of the current user is determined.**
+**1. The OS of the current user is determined.**
 
 The following Kotlin function was created and used to determine the OS version of the current user:
 
@@ -21,8 +21,8 @@ The following Kotlin function was created and used to determine the OS version o
 
 This Kotlin function `getAndroidVersion` is designed to retrieve information about the Android operating system version and the associated SDK (Software Development Kit) version. It does the following:
 
-* It retrieves the release version of the Android operating system using Build.VERSION.RELEASE and store it in the release variable. 
-* Then it also retrieves the SDK version of the Android operating system using Build.VERSION.SDK_INT and stores it in the `sdkVersion` variable. 
+* It retrieves the release version of the Android operating system using `Build.VERSION.RELEASE` and store it in the release variable. 
+* Then it also retrieves the SDK version of the Android operating system using `Build.VERSION.SDK_INT` and stores it in the `sdkVersion` variable. 
 * Finally, it constructs a string that combines both the Android SDK version and the release version, forming a human-readable representation, and returns it.
 
 So, when `getAndroidVersion()` is called, it will return a string like "Android SDK: 30, version: 11" if your device is running Android 11 with SDK version 30, for example. This information can be useful for logging, diagnostics, or displaying system information to the user.
@@ -38,7 +38,7 @@ To avoid storing the same value of the same user, more than once in the database
 * Inside the coroutine, it calls `loginViewModel.storeAndroidVersion(androidVersion)` to store the detected Android version in the Firebase database.
 * It logs a success message if the operation was successful and an error message if an exception occurred.
 
-2. **The value of the OS version is stored in the Firebase database.**
+**2. The value of the OS version is stored in the Firebase database.**
 
 The following function stores the value of the user's device Android version in the database:
 
@@ -46,7 +46,7 @@ The following function stores the value of the user's device Android version in 
 
 The function is executed in an asynchronous way in a coroutine context.
 
-3. **The information in the database collection is retrieved and analyzed, also the results are put into a graph.**
+**3. The information in the database collection is retrieved and analyzed, also the results are put into a graph.**
 
 The results of the graph can be seen in the following bar chart:
 
