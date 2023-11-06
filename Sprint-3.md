@@ -11,7 +11,45 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 ### 1. What is the operating system of the devices on which the application is installed?
 
-![BG - OS](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/49088a7d-f094-48a5-b83e-7dfe64a2301e)
+To determine the operating system version, the following steps are followed: 
+
+1. **The OS of the current user is determined.**
+
+The following Kotlin function was created and used to determine the OS version of the current user:
+
+<img width="494" alt="Captura de pantalla 2023-11-06 a la(s) 3 51 33 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b090477c-36b3-44d3-b795-c6ff4a22393e">
+
+This Kotlin function `getAndroidVersion` is designed to retrieve information about the Android operating system version and the associated SDK (Software Development Kit) version. It does the following:
+
+* It retrieves the release version of the Android operating system using Build.VERSION.RELEASE and store it in the release variable. 
+* Then it also retrieves the SDK version of the Android operating system using Build.VERSION.SDK_INT and stores it in the `sdkVersion` variable. 
+* Finally, it constructs a string that combines both the Android SDK version and the release version, forming a human-readable representation, and returns it.
+
+So, when `getAndroidVersion()` is called, it will return a string like "Android SDK: 30, version: 11" if your device is running Android 11 with SDK version 30, for example. This information can be useful for logging, diagnostics, or displaying system information to the user.
+
+To avoid storing the same value of the same user, more than once in the database, the Android Shared Preferences are used. So, the `getAndroidVersion()` will only be called when the user downloads the app for the first time. This is done in the following code inside the `onResume()` method of the `LogInActivity`:
+
+<img width="737" alt="Captura de pantalla 2023-11-06 a la(s) 4 08 59 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/8c50c2ff-5ecb-4973-be69-3010edd4bafa">
+
+* The code first checks whether a boolean preference called `firstrun` is set to true using prefs!!.getBoolean("firstrun", true). This is a common pattern to determine if the app is being run for the first time.
+* It sets the `firstrun` preference to false so that the code doesn't run on subsequent launches.
+* It retrieves the Android operating system version using the `getAndroidVersion()` function and stores it in the `androidVersion` variable.
+* It initializes a CoroutineScope with the main dispatcher, which is used for asynchronous operations.
+* Inside the coroutine, it calls `loginViewModel.storeAndroidVersion(androidVersion)` to store the detected Android version in the Firebase database.
+* It logs a success message if the operation was successful and an error message if an exception occurred.
+
+2. **The value of the OS version is stored in the Firebase database.**
+
+The following function stores the value of the user's device Android version in the database:
+
+<img width="683" alt="Captura de pantalla 2023-11-06 a la(s) 4 13 40 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/db1c8239-6daa-4914-8ff2-0ff51ed93a67">
+
+The function is executed in an asynchronous way in a coroutine context.
+
+3. **The information in the database collection is retrieved and analyzed, also the results are put into a graph.**
+
+The results of the graph can be seen in the following bar chart:
+
 
 
 ### 2. What is the average app usage time?
