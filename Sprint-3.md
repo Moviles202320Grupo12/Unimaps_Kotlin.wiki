@@ -21,7 +21,7 @@ The following Kotlin function was created and used to determine the OS version o
 
 This Kotlin function `getAndroidVersion` is designed to retrieve information about the Android operating system version and the associated SDK (Software Development Kit) version. It does the following:
 
-* It retrieves the release version of the Android operating system using `Build.VERSION.RELEASE` and store it in the release variable. 
+* It retrieves the release version of the Android operating system using `Build.VERSION.RELEASE` and stores it in the release variable. 
 * Then it also retrieves the SDK version of the Android operating system using `Build.VERSION.SDK_INT` and stores it in the `sdkVersion` variable. 
 * Finally, it constructs a string that combines both the Android SDK version and the release version, forming a human-readable representation, and returns it.
 
@@ -50,18 +50,17 @@ The business questions results are stored in the following Firebase collection:
 
 <img width="1222" alt="Captura de pantalla 2023-11-06 a la(s) 5 18 26 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/8b6f3501-777c-4c34-aeba-6c4a537947b5">
 
-**3. The information in the database collection is retrieved and analyzed, also the results are put into a graph.**
+**3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
 
 The results of the graph can be seen in the following bar chart:
 
-![graph_sdk](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/889552ef-36c2-4393-8aa4-e789ae02c676)
+![graph_sdk](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/348ab563-d319-448a-bdf3-bd88582585ec)
 
-In the graph results, it's evident that the majority of app users have Android version 13 with SDK version 33 as their operating system. On the other hand, a smaller proportion of users are on Android versions 9 and 14, with SDKs version 28 and 14 respectively.
+In the graph results, it's evident that the majority of app users have Android version 13 with SDK version 33 as their operating system. On the other hand, a smaller proportion of users are on Android versions 9 and 14, with SDKs versions 28 and 34 respectively.
 
-The following Python script connects to the Firebase database and graphs the results for this business question:
+To get the actual and real data the following Python script is executed to connect to the Firebase database and graphs the results for this business question:
 
-<img width="848" alt="Captura de pantalla 2023-11-06 a la(s) 5 19 50 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/6c95d9a8-1579-4d44-8af0-67ded033a3e9">
-
+<img width="699" alt="Captura de pantalla 2023-11-06 a la(s) 5 26 19 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/27e38fc9-e887-471e-85d6-671d5fa0023a">
 
 ### 2. What is the average app usage time?
 
