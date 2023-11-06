@@ -46,10 +46,21 @@ The following function stores the value of the user's device Android version in 
 
 The function is executed in an asynchronous way in a coroutine context.
 
+The business questions results are stored in the following Firebase collection: 
+
+<img width="1222" alt="Captura de pantalla 2023-11-06 a la(s) 5 18 26 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/8b6f3501-777c-4c34-aeba-6c4a537947b5">
+
 **3. The information in the database collection is retrieved and analyzed, also the results are put into a graph.**
 
 The results of the graph can be seen in the following bar chart:
 
+![graph_sdk](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/889552ef-36c2-4393-8aa4-e789ae02c676)
+
+In the graph results, it's evident that the majority of app users have Android version 13 with SDK version 33 as their operating system. On the other hand, a smaller proportion of users are on Android versions 9 and 14, with SDKs version 28 and 14 respectively.
+
+The following Python script connects to the Firebase database and graphs the results for this business question:
+
+<img width="848" alt="Captura de pantalla 2023-11-06 a la(s) 5 19 50 a  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/6c95d9a8-1579-4d44-8af0-67ded033a3e9">
 
 
 ### 2. What is the average app usage time?
