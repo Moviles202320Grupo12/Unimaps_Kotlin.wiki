@@ -24,12 +24,16 @@ In the following image we can see some users authenticated with the app with dif
 ### a. Specify what are your BQs for this sprint.
 
 [1. What is the operating system of the devices on which the application is installed?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#1-what-is-the-operating-system-of-the-devices-on-which-the-application-is-installed)
+
 [2. What is the average app usage time?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#2-what-is-the-average-app-usage-time)
+
 [3. Which is the most used way to log in?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#3-which-is-the-most-used-way-to-log-in)
+
 [4. How many coupons are claimed by users?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#4-how-many-coupons-are-claimed-by-users)
 
 ### b. Specify what is your eventual connectivity strategy(ies).
 [Map connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#map-connectivity-management)
+
 [Events connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#events-connectivity-management)
 
 ### c. Specify what is your local storage strategy(ies).
