@@ -9,6 +9,10 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ## List all the features implemented in sprint 2.
 
 ### a. 1 functionality that uses at least one sensor in the phone: Points
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/3472a404-6e11-46e3-8ba0-72a954a497b4)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/f6b21cf4-ea95-449e-a85a-81faf0bdc225)
+
+
 
 ### b. 1 functionality that answers type 2 questions: Events
 
