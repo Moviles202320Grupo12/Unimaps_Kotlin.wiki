@@ -86,23 +86,21 @@ Finally, we make a graph with the total average for each of the months to realiz
 
 ### 3. Which is the most used way to log in?
 
-**1. The number of coupons of the current user are determined.**
+**1. The way to log in that the current user used is determined.**
 
-**2. The number of coupons per user are stored in the Firebase database.**
-
-**3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
-
-**1. The number of coupons of the current user are determined.**
-
-**2. The number of coupons per user are stored in the Firebase database.**
+**2. The way to log in that the current user used is stored in the Firebase database.**
 
 **3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
 
-The results of the business question analysis can be seen in the following bar chart:
+The results of the business question analysis can be seen in the following charts:
 
 ![WAYS_TO_LOGIN](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/28615d45-33bf-4608-bec0-92adb54361d1)
 
 <img width="703" alt="Captura de pantalla 2023-11-06 a la(s) 9 19 09 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/18868c33-1e76-4b67-915f-5953b916c6db">
+
+![WAYS_LOGIN_PIE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/5af40b01-c3cc-4cb2-b933-e0ecfdeebc1d)
+
+
 
 ### 4. How many coupons are claimed by users?
 
