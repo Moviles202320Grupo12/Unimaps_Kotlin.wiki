@@ -103,8 +103,16 @@ The results of the business question analysis can be seen in the following chart
 ### 4. How many coupons are claimed by users?
 
 **1. The number of coupons of the current user are determined.**
+To determine how many coupons each user has claimed, first of all, we check the local storage, just like with walking points.
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/3b506281-91aa-4994-8f33-721039020b5e)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/c2ada2aa-c53f-4db6-9e9a-eefe523144e2)
 
 **2. The number of coupons per user are stored in the Firebase database.**
+Then, we record the number of coupons obtained in Firebase so that the corresponding analysis can be carried out, only if there is an internet connection, if there is not, the coupons are kept in the local storage so that they are updated when the connection is recovered.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/ffa89584-72a0-47bf-863a-fbde24640119)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/e3f66e76-410c-4c67-afc4-d52637981706)
+
 
 **3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
 
@@ -112,7 +120,10 @@ The results of the business question analysis can be seen in the following bar c
 
 ![Coupons per user](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/018f162e-bcc9-4043-a94d-a433cac4e921)
 
-<img width="905" alt="Captura de pantalla 2023-11-06 a la(s) 8 58 49 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ab91d8-bb64-42b6-addd-b06e84d88239">
+And this was the python script that was used to perform said analysis, accessing the user data and displaying it in the graph above.
+
+<img width="905" alt="Captura de pantalla 2023-11-06 a la(s) 8 58 49 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ab91d8-bb64-42b6-addd-b06e84d88239">
+
 
 
 ## Eventual connectivity strategies 🌐
