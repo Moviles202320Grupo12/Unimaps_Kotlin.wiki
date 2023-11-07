@@ -178,6 +178,7 @@ The view of the walking points and the coupons claimed are enabled when there is
 
 
 **View of the Walking Points without internet connection:**
+
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/cf017ebd-6f57-4ca5-ad47-e68292159535)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/91de4f8f-800f-4413-a43b-2ee3db916910)
 
@@ -188,6 +189,7 @@ The view of the walking points and the coupons claimed are enabled when there is
 
 
 **View of the Walking points with internet connection:**
+
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/3472a404-6e11-46e3-8ba0-72a954a497b4)
 
 
