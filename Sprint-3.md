@@ -16,7 +16,7 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ### d. Specify what is your multi-threading strategy(ies).
 ### e. Specify what is your caching strategy(ies).
 
-### Map interaction:
+
 
 
 ## Business questions relevant to the sprint 💼 
