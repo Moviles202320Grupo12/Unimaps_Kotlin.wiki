@@ -96,11 +96,9 @@ The results of the business question analysis can be seen in the following chart
 
 ![WAYS_TO_LOGIN](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/28615d45-33bf-4608-bec0-92adb54361d1)
 
+![WAYS_LOGIN_PIE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/54e86603-0967-4c88-bc34-c37bbb075d8d)
+
 <img width="703" alt="Captura de pantalla 2023-11-06 a la(s) 9 19 09 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/18868c33-1e76-4b67-915f-5953b916c6db">
-
-![WAYS_LOGIN_PIE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/5af40b01-c3cc-4cb2-b933-e0ecfdeebc1d)
-
-
 
 ### 4. How many coupons are claimed by users?
 
