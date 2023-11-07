@@ -16,7 +16,7 @@ In this sprint, we use the Firebase authentication service to authenticate users
 
 In the following image, we can see a user authenticating using the Email/password authentication service:
 
-<img width="343" alt="Captura de pantalla 2023-11-06 a la(s) 10 23 35 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/c03eb179-269d-49d0-9f47-b7e6a32c016d">
+<img width="350" alt="Captura de pantalla 2023-11-06 a la(s) 10 57 27 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/5213a27c-8451-4ccf-be00-925b48e5d765">
 
 After a successful login to the app, the user can enter the app providing his email account and password credentials.
 
