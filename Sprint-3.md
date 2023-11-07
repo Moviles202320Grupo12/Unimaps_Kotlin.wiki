@@ -17,6 +17,10 @@ In this sprint, we use the Firebase authentication to authenticate users with ou
 
 2. Social authentication with Google account (Gmail account): 
 
+In the following image we can see some users authenticated with the app with different methods:
+
+<img width="576" alt="Captura de pantalla 2023-11-06 a la(s) 10 04 24 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/d0485edf-a3c9-410b-be86-55293287f24c">
+
 ### a. Specify what are your BQs for this sprint.
 
 ### 1. What is the operating system of the devices on which the application is installed?
@@ -29,9 +33,7 @@ In this sprint, we use the Firebase authentication to authenticate users with ou
 ### Events connectivity management: 
 
 ### c. Specify what is your local storage strategy(ies).
-
 ### d. Specify what is your multi-threading strategy(ies).
-[Corutines and asynchronous functions:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#corutines-and-asynchronous-functions)
 ### e. Specify what is your caching strategy(ies).
 
 
