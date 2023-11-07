@@ -178,3 +178,4 @@ The purpose of this caching strategy is to store the list of events locally on t
 
 This approach is useful for improving app performance and ensuring that users can access event data even when they are not connected to the internet. It's a common strategy for mobile apps that need to handle offline scenarios. The code uses the Gson library for JSON serialization and deserialization of event data.
 
+## Ethical Component
