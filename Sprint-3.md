@@ -66,6 +66,19 @@ In the following image we can see a sample of users authenticated with the app w
 
 <img width="589" alt="Captura de pantalla 2023-11-06 a la(s) 10 26 27 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/685eee73-5d7b-4988-afb2-d3d636674b8e">
 
+### Maps integration:
+
+For this sprint, the graphical part of the map was enhanced, and the context-aware feature was improved, as it now displays a message when visiting the university. Location and navigation are not yet implemented.
+
+* **In the following image, we can see the map implementation in the app navigation fragment when a user is visiting the university campus:**
+
+<img width="350" alt="Captura de pantalla 2023-11-06 a la(s) 11 47 44 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/0d9df889-8882-4944-ab4d-e2bdf94c755c">
+
+* **Here is the app navigation panel (even though the navigation is not functioning yet):**
+
+<img width="347" alt="Captura de pantalla 2023-11-06 a la(s) 11 49 01 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/1d6ec54c-b84f-43fe-8504-c08764b98a6e">
+
+The default location is Los Andes University campus the navigation features are not yet developed.
 
 ### a. Specify what are your BQs for this sprint.
 
