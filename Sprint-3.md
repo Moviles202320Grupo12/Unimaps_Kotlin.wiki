@@ -96,6 +96,19 @@ The map navigation and visualization features are disabled when there is no inte
 
 **View of the map without internet connection:**
 
+### Events connectivity management: 
+The Event filtering and visualization features are disabled when there is no internet connection. Nevertheless, to avoid any connectivity antipatterns the app informs the user of this situation indicating that it is not possible to visualize the events without an internet connection and as soon the connection returns the map will be displayed again.
+
+And in the case that the user visualized the events before losing internet connection, the events will be saved in a cache.
+
+**View of the Events Feed without internet connection:**
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/af9e5b5a-31cd-4922-9421-4e0ae691105a)
+
+
+**View of the Events Feed with internet connection:**
+
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ebd591ee-758e-40d1-b3f4-e08d01cee65d)
+
 ## Local storage strategies 🗄️
 
 
@@ -161,3 +174,4 @@ It does the following:
 The purpose of this caching strategy is to store the list of events locally on the device for offline use. When the app is launched or when there is no internet connectivity, the code attempts to load the events from the cache. If the cache file doesn't exist or there is an issue with reading it, the app displays a message indicating that there is no internet and that the events will be loaded when internet connectivity is available.
 
 This approach is useful for improving app performance and ensuring that users can access event data even when they are not connected to the internet. It's a common strategy for mobile apps that need to handle offline scenarios. The code uses the Gson library for JSON serialization and deserialization of event data.
+
