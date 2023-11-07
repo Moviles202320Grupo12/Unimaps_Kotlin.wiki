@@ -26,11 +26,15 @@ The context aware part of this feature is related to the ability of the user to 
 
 ### d. 1 functionality that is considered smart features: Energy efficient
 
+When device is low on charge the feature will try to minimize energy loss by avoiding extensive searches and manipulations of data that is not in memory
+
 ### e. 1 functionality that allows users authentication: Login
 To implement a functionality that allows the user to authenticate, we implement sign in form and a sign up form. The code snippet below demonstrates how this functionalities are integrated into the kotlin application:
 ![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d3fae0ec-7b06-4451-87a1-ad7e368d9f59)
 
 ### f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
+
+Map that is connected to an external database
 
 ##  Sprint 3 Features 🌟:
 
