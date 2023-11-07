@@ -36,6 +36,7 @@ In the following image we can see some users authenticated with the app with dif
 
 [Events connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#events-connectivity-management)
 
+[Walking Points connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-connectivity-management)
 ### c. Specify what is your local storage strategy(ies).
 ### d. Specify what is your multi-threading strategy(ies).
 ### e. Specify what is your caching strategy(ies).
