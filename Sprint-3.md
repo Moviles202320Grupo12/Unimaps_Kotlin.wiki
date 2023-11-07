@@ -6,31 +6,7 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ## Sprint 2 Features 🌟:
 
 
-## Log in view and register view:
-In this view, we can see the two main options when users access the app. On one hand, log in to the app as an already registered user, and on the other hand register as a new user of the app.
-
-https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ba3a71-2144-4a6b-988c-cd9fc5bdd7b9
-
-
-https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/81b810f6-e71a-430d-bf91-ed6de0ce880c
-
-
-## EventsFeed view 
-In this view, we enter the Events feed where a list of the closest Event are in display, these events can be filtered and with one particular event is selected it will send the used to a details view of the Event where the user can click a button to be sent to the inscription website or to mark the event as one of interest
-
-
-https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/e388dfd8-85c2-40b2-8303-7204cad47b27
-
-
-
-## Search Tutor view:
-
-This view allows a user to see a list of the current available tutors and can filter them according to their needs.
-https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/6dc12729-285b-4065-92d1-fce5d7b8172c
-
-
-
-## List all the features implemented in this sprint.
+## List all the features implemented in sprint 2.
 
 ### a. 1 functionality that uses at least one sensor in the phone: Points
 
