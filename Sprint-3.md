@@ -98,6 +98,10 @@ The results of the business question analysis can be seen in the following chart
 
 ![WAYS_LOGIN_PIE](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/54e86603-0967-4c88-bc34-c37bbb075d8d)
 
+From the graph results, it's evident that the majority of app users use the email and password method of authentication to log in. On the other hand, a smaller proportion of users use the Google auth authentication method. This means that we should focus on providing high availability and a good user experience for these auths methods.
+
+To get the actual and real data the following Python script is executed to connect to the Firebase database and graphs the results for this business question:
+
 <img width="703" alt="Captura de pantalla 2023-11-06 a la(s) 9 19 09 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/18868c33-1e76-4b67-915f-5953b916c6db">
 
 ### 4. How many coupons are claimed by users?
