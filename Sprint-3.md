@@ -6,6 +6,16 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 Sprint 2 Features 🌟:
 
 Sprint 3 Features 🌟:
+
+### Auth with Firebase services:
+
+1. Authentication with email and password in Firebase
+
+
+2. Social Authentication with Google account(Gmail)
+
+### Map interaction:
+
 ##  Sprint 3 Features 🌟:
 ### a. Specify what are your BQs for this sprint.
 ### b. Specify what is your eventual connectivity strategy(ies).
