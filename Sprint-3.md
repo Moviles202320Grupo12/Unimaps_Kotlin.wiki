@@ -18,12 +18,7 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 ### Map interaction:
 
-##  Sprint 3 Features 🌟:
-### a. Specify what are your BQs for this sprint.
-### b. Specify what is your eventual connectivity strategy(ies).
-### c. Specify what is your local storage strategy(ies).
-### d. Specify what is your multi-threading strategy(ies).
-### e. Specify what is your caching strategy(ies).
+
 ## Business questions relevant to the sprint 💼 
 
 ### 1. What is the operating system of the devices on which the application is installed?
