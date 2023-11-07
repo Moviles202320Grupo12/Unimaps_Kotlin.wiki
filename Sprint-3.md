@@ -38,10 +38,14 @@ In the following image we can see some users authenticated with the app with dif
 
 [Walking Points connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-connectivity-management)
 ### c. Specify what is your local storage strategy(ies).
+
 ### d. Specify what is your multi-threading strategy(ies).
+
+[Corutines and asynchronous functions:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#corutines-and-asynchronous-functions)
+
 ### e. Specify what is your caching strategy(ies).
 
-
+[Events Feed Cache:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#events-feed-cache)
 
 
 ## Business questions relevant to the sprint 💼 
