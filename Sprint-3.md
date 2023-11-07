@@ -10,10 +10,15 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 ### Authentication with Firebase service 
 
-In this sprint, we use the Firebase authentication to authenticate users with our app. We mainly use these two methods:
+In this sprint, we use the Firebase authentication service to authenticate users with our app. We mainly use these two methods:
 
 1. **Email and password authentication:**
 
+In the following image, we can see a user authenticating using the Email/password authentication service:
+
+<img width="343" alt="Captura de pantalla 2023-11-06 a la(s) 10 23 35 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/c03eb179-269d-49d0-9f47-b7e6a32c016d">
+
+After a successful login to the app, the user can enter the app providing his email account and password credentials.
 
 2. **Social authentication with Google account (Gmail account):**
 
@@ -21,9 +26,12 @@ In the following image, we can see a user authenticating using the Firebase soci
 
 <img width="347" alt="Captura de pantalla 2023-11-06 a la(s) 10 19 53 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/54fef967-dfa4-4d67-99a7-ac8583862391">
 
-In the following image we can see some users authenticated with the app with different methods:
+After a successful login to the app, the user can enter with his Google account.
 
-<img width="576" alt="Captura de pantalla 2023-11-06 a la(s) 10 04 24 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/d0485edf-a3c9-410b-be86-55293287f24c">
+In the following image we can see a sample of users authenticated with the app with different methods:
+
+<img width="589" alt="Captura de pantalla 2023-11-06 a la(s) 10 26 27 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/685eee73-5d7b-4988-afb2-d3d636674b8e">
+
 
 ### a. Specify what are your BQs for this sprint.
 
