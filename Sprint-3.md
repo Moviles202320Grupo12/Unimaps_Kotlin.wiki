@@ -257,19 +257,20 @@ Our strategy for local storage in our application is mainly based on saving impo
 
 Therefore, we decided to apply the local storage strategy to the walking points as follows:
       
-     * First of all, with the getInt function, we obtain the values stored in local memory of the coupons and points, to be able to show them to the user 
-       and perform update operations with them. This is done as soon as you enter the walking points view.
+- First of all, with the getInt function, we obtain the values stored in local memory of the coupons and points, to be able to show them to the user 
+and perform update operations with them. This is done as soon as you enter the walking points view.
+
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/b77a86e0-dc12-4386-bde1-d359627fe254)
 
-     *We use the sharedpreferences tool provided by Android to access the local memory and edit it, then, as seen in the image below, with the editor 
-      variable, we enter our two data of type Int, which would be the number of points it has the user and the number of coupons claimed at the end of 
-      the walking points activity, we do this so that the app does not have to go to memory every time a step is taken, thus saving resources, but saving 
-      the data over time not so long to reduce the possibility of loss and have them updated for the user.
+- We use the sharedpreferences tool provided by Android to access the local memory and edit it, then, as seen in the image below, with the editor 
+variable, we enter our two data of type Int, which would be the number of points it has the user and the number of coupons claimed at the end of 
+the walking points activity, we do this so that the app does not have to go to memory every time a step is taken, thus saving resources, but saving 
+the data over time not so long to reduce the possibility of loss and have them updated for the user.
 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/412e03b5-d649-441e-a103-0c01ea0d9aed)
 
-    *Below is shown how the points are correctly saved in local memory once the walking points view is exited, with the "StepCount" tag that serves as a 
-     key to access them.
+- Below is shown how the points are correctly saved in local memory once the walking points view is exited, with the "StepCount" tag that serves as a 
+key to access them.
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/5ccf6539-0802-4677-b59f-d7caf4e5adc5)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/bcd0dd79-03a9-49cb-bec8-d14c1d0d75a6)
 
