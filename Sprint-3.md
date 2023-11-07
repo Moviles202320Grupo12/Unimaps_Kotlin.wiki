@@ -11,7 +11,13 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 ### 1. What is the operating system of the devices on which the application is installed?
 ### 2. What is the average app usage time?
+### 3. which is most used way to log in?
+### 4. How many coupons are claimed by users?
+
 ### b. Specify what is your eventual connectivity strategy(ies).
+### Map connectivity management: 
+### Events connectivity management: 
+
 ### c. Specify what is your local storage strategy(ies).
 ### d. Specify what is your multi-threading strategy(ies).
 ### e. Specify what is your caching strategy(ies).
