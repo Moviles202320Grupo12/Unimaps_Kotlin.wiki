@@ -173,6 +173,24 @@ And in the case that the user visualized the events before losing internet conne
 
 <img width="364"  src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ebd591ee-758e-40d1-b3f4-e08d01cee65d">
 
+### Walking Points connectivity management: 
+The view of the walking points and the coupons claimed are enabled when there is no internet connection. However, the record of points earned or coupons claimed cannot be uploaded to Firebase until the user recovers their connection, therefore, so that the user does not lose their points or coupons, these will be saved permanently. local, and when it leaves the walking points view, you will be notified with a small message that the points could not be saved correctly in the cloud, but as soon as you recover your connection, these will be saved, since we already have an image of these locally.
+
+
+**View of the Walking Points without internet connection:**
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/cf017ebd-6f57-4ca5-ad47-e68292159535)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/91de4f8f-800f-4413-a43b-2ee3db916910)
+
+
+
+
+
+
+
+**View of the Walking points with internet connection:**
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/3472a404-6e11-46e3-8ba0-72a954a497b4)
+
+
 
 ## Local storage strategies 🗄️
 
