@@ -4,7 +4,6 @@ Sprint 3 - Kotlin team
 https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Documents/App%20Report-3.pdf.docx?d=w234fdcc9a3d449d0b91b04a2dd693e75&csf=1&web=1&e=ItlnyA
 # Sprint 3 Derivables:
 ## List of Sprint 2 Features 🌟:
-## List of Sprint 3 Features 🌟:
 
 
 ## Business questions relevant to the sprint 💼 
@@ -80,6 +79,19 @@ To get the actual and real data the following Python script is executed to conne
 
 
 ### 4. How many coupons are claimed by users?
+
+**1. The number of coupons of the current user are determined.**
+
+**2. The number of coupons per user are stored in the Firebase database.**
+
+**3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
+
+The results of the graph can be seen in the following bar chart:
+
+![Coupons per user](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/018f162e-bcc9-4043-a94d-a433cac4e921)
+
+<img width="905" alt="Captura de pantalla 2023-11-06 a la(s) 8 58 49 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ab91d8-bb64-42b6-addd-b06e84d88239">
+
 
 ## Eventual connectivity strategies 🌐
 
