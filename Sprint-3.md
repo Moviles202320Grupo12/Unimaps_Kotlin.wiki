@@ -12,10 +12,14 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 In this sprint, we use the Firebase authentication to authenticate users with our app. We mainly use these two methods:
 
-1. Email and password authentication:
+1. **Email and password authentication:**
 
 
-2. Social authentication with Google account (Gmail account): 
+2. **Social authentication with Google account (Gmail account):**
+
+In the following image, we can see a user authenticating using the Firebase social authentication service:
+
+<img width="347" alt="Captura de pantalla 2023-11-06 a la(s) 10 19 53 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/54fef967-dfa4-4d67-99a7-ac8583862391">
 
 In the following image we can see some users authenticated with the app with different methods:
 
