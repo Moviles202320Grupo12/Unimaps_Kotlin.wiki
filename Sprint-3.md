@@ -71,10 +71,15 @@ If we notice, the time ends only when destroying the main activity, and then sho
 
 
 Subsequently, with the data in the database, we make a graph with the average usage time of each of the few users so far, which is measured with the total time over the number of times they have used the application. With this graph we can see how many users use the application very little or a lot and improve regarding that.
+
 ![Average-User](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/d4464561-5cf0-4b20-b63d-90767c1ad317)
+
 Here we can see the average total usage among all users for the month of October, this graph would be made for all months.
+
 ![Promedio](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/93a4e879-92bc-4404-b3c1-267415e02c9e)
+
 Finally, we make a graph with the total average for each of the months to realize how the average is evolving over time, ensuring that this average goes up.
+
 ![Average-Month](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/39659621-d17b-499e-ab4c-2bca8122b00f)
 
 
