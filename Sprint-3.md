@@ -6,6 +6,56 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 ## Sprint 2 Features 🌟:
 
 
+## Log in view and register view:
+In this view, we can see the two main options when users access the app. On one hand, log in to the app as an already registered user, and on the other hand register as a new user of the app.
+
+https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ba3a71-2144-4a6b-988c-cd9fc5bdd7b9
+
+
+https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/81b810f6-e71a-430d-bf91-ed6de0ce880c
+
+
+## EventsFeed view 
+In this view, we enter the Events feed where a list of the closest Event are in display, these events can be filtered and with one particular event is selected it will send the used to a details view of the Event where the user can click a button to be sent to the inscription website or to mark the event as one of interest
+
+
+https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/e388dfd8-85c2-40b2-8303-7204cad47b27
+
+
+
+## Search Tutor view:
+
+This view allows a user to see a list of the current available tutors and can filter them according to their needs.
+https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/6dc12729-285b-4065-92d1-fce5d7b8172c
+
+
+
+## List all the features implemented in this sprint.
+
+### a. 1 functionality that uses at least one sensor in the phone: Points
+
+### b. 1 functionality that answers type 2 questions: Events
+
+To implement a functionality that allows to answer type 2 questions ,first we made so that if a user wanted more info he could select the event and access a details view of the event that contains 2 options , a button for inscription to the event and an interest button for later notification, this would allow us to see how the user interaction of the app influences the assistance of certain events.
+
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ec9fdb8b-3b58-4cfe-ae44-bf2fa62dcbe9)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/f8c09196-2a4a-4eea-ac15-49ca4905db0a)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/90512c0c-334d-45bb-a0d0-a6a7e6e59e8f)
+
+
+### c. 1 functionality that is context aware: Tutors
+The context aware part of this feature is related to the ability of the user to filter in any way he wishes the existing Tutors according to his needs and in the future , depending of the student information only show what is relevant for him.
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/7e87f0bc-d6f7-41aa-9897-e936382d2f5c)
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/6519a9fa-1af8-467d-9470-d27a2143ac5f)
+
+### d. 1 functionality that is considered smart features: Energy efficient
+
+### e. 1 functionality that allows users authentication: Login
+To implement a functionality that allows the user to authenticate, we implement sign in form and a sign up form. The code snippet below demonstrates how this functionalities are integrated into the kotlin application:
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d3fae0ec-7b06-4451-87a1-ad7e368d9f59)
+
+### f. 1 functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
+
 ##  Sprint 3 Features 🌟:
 
 ### Authentication with Firebase service 
