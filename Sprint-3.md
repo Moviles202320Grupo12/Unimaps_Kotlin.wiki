@@ -84,14 +84,25 @@ Finally, we make a graph with the total average for each of the months to realiz
 
 
 
-
-
-
 ### 3. Which is the most used way to log in?
 
-![log in dist](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/75150266-fae1-4647-a78d-0e775e2c56d6)
-![log in counts](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/0715ccef-ab48-4680-9afb-da5d49709d0b)
+**1. The number of coupons of the current user are determined.**
 
+**2. The number of coupons per user are stored in the Firebase database.**
+
+**3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
+
+**1. The number of coupons of the current user are determined.**
+
+**2. The number of coupons per user are stored in the Firebase database.**
+
+**3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
+
+The results of the business question analysis can be seen in the following bar chart:
+
+![WAYS_TO_LOGIN](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/28615d45-33bf-4608-bec0-92adb54361d1)
+
+<img width="703" alt="Captura de pantalla 2023-11-06 a la(s) 9 19 09 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/18868c33-1e76-4b67-915f-5953b916c6db">
 
 ### 4. How many coupons are claimed by users?
 
@@ -101,7 +112,7 @@ Finally, we make a graph with the total average for each of the months to realiz
 
 **3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
 
-The results of the graph can be seen in the following bar chart:
+The results of the business question analysis can be seen in the following bar chart:
 
 ![Coupons per user](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/018f162e-bcc9-4043-a94d-a433cac4e921)
 
