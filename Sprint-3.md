@@ -253,6 +253,13 @@ The view of the walking points and the coupons claimed are enabled when there is
 ## Local storage strategies 🗄️
 ### Walking Points Local Storage
 
+Our strategy for local storage in our application is mainly based on saving important information in memory, but that does not require too much space, thinking about the hardware specifications that user devices may have, the comfort and privacy when it comes to manage this data.
+
+Therefore, we decided to apply the local storage strategy to the walking points as follows:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/412e03b5-d649-441e-a103-0c01ea0d9aed)
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/b77a86e0-dc12-4386-bde1-d359627fe254)
 
 
 ## Multi-threading/Concurrency strategies 🧵
