@@ -103,12 +103,14 @@ And in the case that the user visualized the events before losing internet conne
 
 **View of the Events Feed without internet connection:**
 
-[[File:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/af9e5b5a-31cd-4922-9421-4e0ae691105a)|thumb|250px|alt=Description of the image]]
+<img width="364"  src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/af9e5b5a-31cd-4922-9421-4e0ae691105a">
+
 
 
 **View of the Events Feed with internet connection:**
 
-![EFeedint](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ebd591ee-758e-40d1-b3f4-e08d01cee65d)
+<img width="364"  src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ebd591ee-758e-40d1-b3f4-e08d01cee65d">
+
 
 ## Local storage strategies 🗄️
 
