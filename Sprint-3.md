@@ -7,6 +7,16 @@ https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Doc
 
 
 ##  Sprint 3 Features 🌟:
+
+### Authentication with Firebase service 
+
+In this sprint, we use the Firebase authentication to authenticate users with our app. We mainly use these two methods:
+
+1. Email and password authentication:
+
+
+2. Social authentication with Google account (Gmail account): 
+
 ### a. Specify what are your BQs for this sprint.
 
 ### 1. What is the operating system of the devices on which the application is installed?
