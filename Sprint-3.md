@@ -91,12 +91,11 @@ The map navigation and visualization features are disabled when there is no inte
 
 **View of the map with internet connection:**
 
-<img width="500" alt="MAPS_WITH_INTERNET" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/58dbcb05-5704-4968-90e0-3530cd0fd6b4">
-
+![MAPS_WITH_INTERNET](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/666ecfd4-4db4-47ab-9e93-02f82efc286e)
 
 **View of the map without internet connection:**
 
-<img width="500" alt="MAPS_WITHOUT_INTERNET" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/65b308e0-7e06-40c5-8bab-1231348667f3">
+![MAPS_WITHOUT_INTERNET](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/05c0e1b2-040d-4f17-84cb-74e441ba56d5)
 
 ### Events connectivity management: 
 The Event filtering and visualization features are disabled when there is no internet connection. Nevertheless, to avoid any connectivity antipatterns the app informs the user of this situation indicating that it is not possible to visualize the events without an internet connection and as soon the connection returns the map will be displayed again.
