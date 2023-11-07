@@ -63,8 +63,18 @@ To get the actual and real data the following Python script is executed to conne
 
 ### 2. What is the average app usage time?
 
+To determine the average amount that a person uses the application, we use a time measurement that measures from when the user logged in until the application exits with the following code:
+ 
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/6fc58f9f-fd5b-4a48-a867-c5bc98f3c780)
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/1b3870f7-ef77-4fba-a1de-3742f2f30d2a) 
+If we notice, the time ends only when destroying the main activity, and then showing in the log how much total time the user spent in the application and recording it in the DB.
+
+
+Subsequently, with the data in the database, we make a graph with the average usage time of each of the few users so far, which is measured with the total time over the number of times they have used the application. With this graph we can see how many users use the application very little or a lot and improve regarding that.
 ![Average-User](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/d4464561-5cf0-4b20-b63d-90767c1ad317)
+Here we can see the average total usage among all users for the month of October, this graph would be made for all months.
 ![Promedio](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/93a4e879-92bc-4404-b3c1-267415e02c9e)
+Finally, we make a graph with the total average for each of the months to realize how the average is evolving over time, ensuring that this average goes up.
 ![Average-Month](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/39659621-d17b-499e-ab4c-2bca8122b00f)
 
 
