@@ -3,16 +3,18 @@ Sprint 3 - Kotlin team
 ###
 https://uniandes-my.sharepoint.com/:w:/r/personal/j_alfonsor_uniandes_edu_co/Documents/App%20Report-3.pdf.docx?d=w234fdcc9a3d449d0b91b04a2dd693e75&csf=1&web=1&e=ItlnyA
 # Sprint 3 Derivables:
-Sprint 2 Features 🌟:
-
-Sprint 3 Features 🌟:
-
-### Auth with Firebase services:
-
-1. Authentication with email and password in Firebase
+## Sprint 2 Features 🌟:
 
 
-2. Social Authentication with Google account(Gmail)
+##  Sprint 3 Features 🌟:
+### a. Specify what are your BQs for this sprint.
+
+### 1. What is the operating system of the devices on which the application is installed?
+### 2. What is the average app usage time?
+### b. Specify what is your eventual connectivity strategy(ies).
+### c. Specify what is your local storage strategy(ies).
+### d. Specify what is your multi-threading strategy(ies).
+### e. Specify what is your caching strategy(ies).
 
 ### Map interaction:
 
