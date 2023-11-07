@@ -102,12 +102,13 @@ The Event filtering and visualization features are disabled when there is no int
 And in the case that the user visualized the events before losing internet connection, the events will be saved in a cache.
 
 **View of the Events Feed without internet connection:**
-![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/af9e5b5a-31cd-4922-9421-4e0ae691105a)
+
+[[File:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/af9e5b5a-31cd-4922-9421-4e0ae691105a)|thumb|250px|alt=Description of the image]]
 
 
 **View of the Events Feed with internet connection:**
 
-![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ebd591ee-758e-40d1-b3f4-e08d01cee65d)
+![EFeedint](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/ebd591ee-758e-40d1-b3f4-e08d01cee65d)
 
 ## Local storage strategies 🗄️
 
