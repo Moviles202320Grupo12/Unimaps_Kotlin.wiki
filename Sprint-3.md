@@ -51,6 +51,8 @@ In the following image we can see a sample of users authenticated with the app w
 [Walking Points connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-connectivity-management)
 ### c. Specify what is your local storage strategy(ies).
 
+[Walking Points Local Storage:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-local-storage)
+
 ### d. Specify what is your multi-threading strategy(ies).
 
 [Corutines and asynchronous functions:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#corutines-and-asynchronous-functions)
@@ -249,6 +251,8 @@ The view of the walking points and the coupons claimed are enabled when there is
 
 
 ## Local storage strategies 🗄️
+### Walking Points Local Storage
+
 
 
 ## Multi-threading/Concurrency strategies 🧵
