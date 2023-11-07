@@ -63,14 +63,14 @@ To get the actual and real data the following Python script is executed to conne
 
 ### 2. What is the average app usage time?
 
-To determine the average amount that a person uses the application, we use a time measurement that measures from when the user logged in until the application exits with the following code:
+To determine the average amount that a person uses the application, we use a time measurement that measures from when the user logs in until the application exits with the following code:
  
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/6fc58f9f-fd5b-4a48-a867-c5bc98f3c780)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/1b3870f7-ef77-4fba-a1de-3742f2f30d2a) 
 If we notice, the time ends only when destroying the main activity, and then showing in the log how much total time the user spent in the application and recording it in the DB.
 
 
-Subsequently, with the data in the database, we make a graph with the average usage time of each of the few users so far, which is measured with the total time over the number of times they have used the application. With this graph we can see how many users use the application very little or a lot and improve regarding that.
+Subsequently, with the data in the database, we make a graph with the average usage time of each of the few users so far, which is measured with the total time over the number of times they have used the application. With this graph, we can see how many users use the application very little or a lot and improve regarding that.
 
 ![Average-User](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/d4464561-5cf0-4b20-b63d-90767c1ad317)
 
@@ -83,12 +83,24 @@ Finally, we make a graph with the total average for each of the months to realiz
 ![Average-Month](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/39659621-d17b-499e-ab4c-2bca8122b00f)
 
 
-
 ### 3. Which is the most used way to log in?
 
 **1. The way to log in that the current user used is determined.**
 
+To determine the way that the current user used to sign in we use the following Kotlin functions:
+<img width="1206" alt="Captura de pantalla 2023-11-06 a la(s) 9 36 49 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/23272036-7d50-403a-993e-3b399063b9f9">
+
+The `firebaseAuthWithGoogle` function updates the database and increases the number of times the user has logged in with his Google account. In the same way, the `signInWithEmailAndPassword` function updates the database and increases the number of times the user has logged in with his email and password.
+
+By implementing these functions we can know how each user has logged in.
+
 **2. The way to log in that the current user used is stored in the Firebase database.**
+
+After determining the current user's way to log in, this value is stored in the Firebase database to do an analysis of the info recollected for all the users. The following function stores this value in the database:
+
+<img width="625" alt="Captura de pantalla 2023-11-06 a la(s) 9 43 50 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/2498e114-ab39-4bf7-b6b1-6b9076f1795a">
+
+As we can see, the `updateWaysLogIn` function, stores the value of the way that the users used to log in to the database. The collection that stores all the documents of each time each user has logged in is called `ways_login`.
 
 **3. The information in the database collection is retrieved and analyzed, and the results are put into a graph.**
 
@@ -124,7 +136,7 @@ The results of the business question analysis can be seen in the following bar c
 
 ![Coupons per user](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/018f162e-bcc9-4043-a94d-a433cac4e921)
 
-And this was the python script that was used to perform said analysis, accessing the user data and displaying it in the graph above.
+This was the Python script that was used to perform said analysis, accessing the user data and displaying it in the graph above.
 
 <img width="905" alt="Captura de pantalla 2023-11-06 a la(s) 8 58 49 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/b0ab91d8-bb64-42b6-addd-b06e84d88239">
 
