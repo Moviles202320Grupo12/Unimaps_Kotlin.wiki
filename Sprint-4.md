@@ -11,5 +11,34 @@ That said, and thinking that we have different clients and users, we think that 
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/57de2b1a-2f08-4938-8426-121fbab04b33)
 ![image](https://github.com/Moviles202320Grupo12/Unimaps_Flutter/assets/82412798/5c2c4e87-d668-467a-b328-eb2348333905)
 
+## 3. Design, implement, and justify micro-optimization strategies within
+the app. For this you have to first evaluate the performance using the profiling tool
+before the micro-optimization implementation, then implement the optimization,
+and finally use the profiling tool again to test the modified features.
+### 3.1. Profiling before optimizations:
+
+
+### 3.2 First Optimization: 
+
+
+## 4. Business questions relevant to the sprint 💼 
+
+
+### 1. How much time does the user take to log in to the application?
+
+### 2. What are the tutors most searched for by users?
+
+### 3. What kind of events are the most selected by users?
+
+
+## 5. New Features
+
+### 5.1 New Maps implementation: Waze integration:
+
+#### 5.1.1 QA #1: Cache Management:
+
+
+#### 5.2.2 QA #2: Eventual Connectivity:
+
 
 
