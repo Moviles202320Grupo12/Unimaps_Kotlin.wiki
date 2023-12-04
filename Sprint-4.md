@@ -1,4 +1,4 @@
-## Sprint 4 - Flutter team
+## Sprint 4 - Kotlin Team
 ## 1. CORRECTIONS MADE SINCE LAST SPRINT
 
 ## 2. VALUE PROPOSITION
