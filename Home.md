@@ -7,7 +7,7 @@ Welcome to the Unimaps_Kotlin wiki!
 
 [Sprint 3](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3)
 
-[Sprint 4] https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-4
+[Sprint 4](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-4)
 
 ## Members 🧑‍🤝‍🧑
 
