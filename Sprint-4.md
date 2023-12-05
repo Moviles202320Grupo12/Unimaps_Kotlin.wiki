@@ -84,6 +84,8 @@ Finally, we modify the search for add a nue search to the tutors when he appears
 
 With this data , is possible to infer which tutors are the most sought after and why.
 ### 3. What kind of events are the most selected by users?
+For the events selected by the users, we add a counter for this value in all of the events, that wen a event is selected by an user, it increments in 1. And vith this information, we generate a grefic with the events mosre selected, that will help us to know wath kind of events promocionate.
+
 ![Imagen de WhatsApp 2023-12-04 a las 21 30 20_4fa27169](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/fe8b3bff-c55a-4ef9-be14-6885af6c8386)
 
 In addition of introducing the capability to register in the events that are shown, a new feature to see the most popular events according to the inscriptions made by user shown in a new view.This way we can visualize the interest of the users in way that they can also interact with the data in real time.
