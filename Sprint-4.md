@@ -55,6 +55,9 @@ We can conclude from the graph that the vast majority of users take around 10 se
 
 ### 3. What kind of events are the most selected by users?
 
+In addition of introducing the capability to register in the events that are shown, a new feature to see the most popular events according to the inscriptions made by user shown in a new view.This way we can visualize the interest of the users in way that they can also interact with the data in real time.
+![Imagen de WhatsApp 2023-12-04 a las 21 06 56_7ff4558e](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d5f7decb-2615-477b-8b05-a88639310644)
+
 
 ## 5. New Features
 
@@ -105,4 +108,3 @@ Beyond just alerting users about connectivity problems, the implemented signs al
 
 The guidance included suggestions such as checking network settings, switching to a more stable network, or trying again later when the connection is more reliable. By adopting this comprehensive approach, the application ensured not only user awareness but also empowered users to take informed actions to optimize their connectivity and improve their interaction with the app.
 
-### 5.3  BQ: What kind of events are the most selected by users? 
