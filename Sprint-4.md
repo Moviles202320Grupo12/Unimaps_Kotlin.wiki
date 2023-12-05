@@ -201,7 +201,7 @@ Sprint 4:
 Tutors connectivity Implemented in the same manner as events.
 
 ### LOCAL STORAGE STRATEGIES:
-
+Our strategy for local storage in our application is mainly based on saving important information in memory, but that does not require too much space, thinking about the hardware specifications that user devices may have, the comfort and privacy when it comes to manage this data.
 [Walking Points Local Storage:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-local-storage)
 
 ### CONCURRENCY/MULTITHREADING:
