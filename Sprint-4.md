@@ -67,6 +67,19 @@ The data was directly extracted from FireStore and analyzed in the following Pyh
 
 To determine the interaction of users with the tutor view and how do they interact with existing tutors, we created various counter that are activated when a search tutor is interacted with.
 
+We added a new attribute to the tutor for count his number of searches:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/0865242c-5c7a-4a36-85d4-e1065ad45bd0)
+
+Also, we added a function in tutors for update the number of searches that have all of the tutors:
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/cdd4ea61-2edb-4e15-a06d-6d28dc71e224)
+
+Finally, we modify the search for add a nue search to the tutors when he appears in the list of result of the search.
+
+![image](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/89108988/230dd5c4-6dbd-4c47-9099-0e79c83ec716)
+
+
 ![Imagen de WhatsApp 2023-12-04 a las 23 00 39_db3d7cb1](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/c66107d2-3ab8-4ad9-baf8-8fcb733b4fc3)
 
 With this data , is possible to infer which tutors are the most sought after and why.
