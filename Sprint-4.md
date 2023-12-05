@@ -1,8 +1,14 @@
 ## Sprint 4 - Kotlin Team
 ## 1. CORRECTIONS MADE SINCE LAST SPRINT
 ### Horizontal views Fixed:
+Tutors, Home, Main, Maps and events
 ### Tutors and events Search bars and Buttons now working as intended
 ### Scroll element added to views where it was missing
+Tutors, Home, Main, Maps and events
+### Fixed Login problems of empty fields and invalid error messages
+### Back button fixed in : 
+### Tutor Shows now the correct view
+Tutors, Home, Main, Maps and events
 ## 2. VALUE PROPOSITION
 Propose and justify the value proposition of your app based on
 your implemented features, implemented business questions, proposed revenue
