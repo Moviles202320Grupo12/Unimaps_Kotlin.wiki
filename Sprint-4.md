@@ -59,7 +59,10 @@ The data was directly extracted from FireStore and analyzed in the following Pyh
 
 ### 2. What are the tutors most searched for by users?
 
+![Imagen de WhatsApp 2023-12-04 a las 23 00 39_db3d7cb1](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/c66107d2-3ab8-4ad9-baf8-8fcb733b4fc3)
+
 ### 3. What kind of events are the most selected by users?
+![Imagen de WhatsApp 2023-12-04 a las 21 30 20_4fa27169](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/fe8b3bff-c55a-4ef9-be14-6885af6c8386)
 
 In addition of introducing the capability to register in the events that are shown, a new feature to see the most popular events according to the inscriptions made by user shown in a new view.This way we can visualize the interest of the users in way that they can also interact with the data in real time.
 ![Imagen de WhatsApp 2023-12-04 a las 21 06 56_7ff4558e](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d5f7decb-2615-477b-8b05-a88639310644)
