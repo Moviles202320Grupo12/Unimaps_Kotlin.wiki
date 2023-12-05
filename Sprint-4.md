@@ -64,7 +64,13 @@ In recent sprints, our map functionality primarily relied on a Google Maps plugi
 
 <img width="846" alt="Captura de pantalla 2023-12-04 a la(s) 8 02 24 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/01872132-d7bd-4279-b7b2-41d287d95836">
 
+### 5.2 New Events Implemntation: Popularity in Events
+
+In addition of introducing the capability to register in the events that are shown, a new feature to see the most popular events according to the inscriptions made by user shown in a new view.This way we can visualize the interest of the users in way that they can also interact with the data in real time.
+![Imagen de WhatsApp 2023-12-04 a las 21 06 56_7ff4558e](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d5f7decb-2615-477b-8b05-a88639310644)
+
 #### 5.1.1 QA #1: Cache Management:
+
 
 When it comes to caching, it's crucial to be mindful of how resources are utilized, especially in this function. An effective approach to managing cache usage is to optimize its consumption, particularly when dealing with images. Therefore, we use Glide to cache the images present in the places of interest and reduce the loading time. Specifically in Glide, we used a disk caching mechanism, that involves storing images on the device's local storage (disk). This caching strategy is crucial for improving performance and user experience in Android applications, particularly in scenarios where network bandwidth is limited or the user is offline. The impacts on performance are:
 
@@ -99,4 +105,4 @@ Beyond just alerting users about connectivity problems, the implemented signs al
 
 The guidance included suggestions such as checking network settings, switching to a more stable network, or trying again later when the connection is more reliable. By adopting this comprehensive approach, the application ensured not only user awareness but also empowered users to take informed actions to optimize their connectivity and improve their interaction with the app.
 
-
+### 5.3  BQ: What kind of events are the most selected by users? 
