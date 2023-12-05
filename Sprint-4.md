@@ -131,7 +131,8 @@ e. functionality that allows users authentication: Login
 d. functionality that is considered smart features: Energy efficient
 f. functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
 Sprint 3:
-
+Authentication with Firebase service
+a
 Sprint 4:
 
 ### BQs:
