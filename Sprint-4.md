@@ -132,12 +132,18 @@ d. functionality that is considered smart features: Energy efficient
 f. functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
 
 #### Sprint 3:
-Authentication with Firebase service
-Events Connected to Firebase Service
-Tutors Connected to firebase service
-Maps integration
+* Authentication with Firebase service
+* Events Connected to Firebase Service
+* Tutors Connected to firebase service
+* Maps integration
 
 #### Sprint 4:
+
+Top registered Events
+Most searched Tutors
+Log in with fingerPrint
+Whatsapp connection
+Maps and Waze Connection
 
 ### BQs:
 
@@ -170,6 +176,11 @@ Maps integration
 
 [Walking Points connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-connectivity-management)
 
+*     Implementation of Temporal Databases for saving the informtion uploaded to the app when there is no internet
+*     Displaying banners to the users when the app changes the connectivity state or when it enter to a view without internet
+*     Usage of Visibility objects to change the displayed elements in moments of struggle of internet
+*     Implementation of method to replace the network images with local default images when needed
+
 Sprint 4:
 Tutors connectivity Implemented in the same manner as events.
 
@@ -181,7 +192,12 @@ Tutors connectivity Implemented in the same manner as events.
 
 [Corutines and asynchronous functions:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#corutines-and-asynchronous-functions)
 
+Asynchronous functions usage: Especially when using the external services like firebase and in all the others cases when an activity can get done without waiting for anything to happen in the app
+
 ### CACHING STRATEGIES:
 [Events Feed Cache:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#events-feed-cache)
+
+Chache implemented to store objects for later presentation in such way it helps the future load times and to allow viewing of the app when there is no connection.
+
 Sprint 4:
 Tutors cache Implemented in the same manner as events.
