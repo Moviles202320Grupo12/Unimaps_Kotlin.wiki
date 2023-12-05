@@ -76,7 +76,7 @@ In recent sprints, our map functionality primarily relied on a Google Maps plugi
 
 <img width="846" alt="Captura de pantalla 2023-12-04 a la(s) 8 02 24 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/01872132-d7bd-4279-b7b2-41d287d95836">
 
-### 5.2 New Events Implemntation: Popularity in Events
+### 5.2 New Events Implementation: Popularity in Events
 
 In addition of introducing the capability to register in the events that are shown, a new feature to see the most popular events according to the inscriptions made by user shown in a new view.This way we can visualize the interest of the users in way that they can also interact with the data in real time.
 ![Imagen de WhatsApp 2023-12-04 a las 21 06 56_7ff4558e](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d5f7decb-2615-477b-8b05-a88639310644)
@@ -123,29 +123,65 @@ https://www.youtube.com/watch?v=u50D10MVa0Q
 ## 7.FUNCTIONALITIES AND DETAILS OF EACH SPRINT UNTIL NOW
 
 ### Features:
-Sprint 2:
+#### Sprint 2:
 a. functionality that uses at least one sensor in the phone: Points
 b. functionality that answers type 2 questions: Events
 c. functionality that is context aware: Tutors
 e. functionality that allows users authentication: Login
 d. functionality that is considered smart features: Energy efficient
 f. functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
-Sprint 3:
+
+#### Sprint 3:
 Authentication with Firebase service
-a
-Sprint 4:
+Events Connected to Firebase Service
+Tutors Connected to firebase service
+Maps integration
+
+#### Sprint 4:
 
 ### BQs:
-Sprint 2:
+
+#### Sprint 2:
+
 1. How long does it take for the user to specify the destination spot?
 2. What are the favorite features of the users?
 3. How much time does it take to register in the app?
 4. How much time does it take to publish something?
-Sprint 3:
-Sprint 4:
+
+#### Sprint 3:
+[1. What is the operating system of the devices on which the application is installed?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#1-what-is-the-operating-system-of-the-devices-on-which-the-application-is-installed)
+
+[2. What is the average app usage time?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#2-what-is-the-average-app-usage-time)
+
+[3. Which is the most used way to log in?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#3-which-is-the-most-used-way-to-log-in)
+
+[4. How many coupons are claimed by users?](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#4-how-many-coupons-are-claimed-by-users)
+
+#### Sprint 4:
+
+1. How much time does the user take to register for the application?
+2. What are the tutors most searched for by users?
+3. What kind of events are the most selected by users?
 
 ### EVENTUAL CONNECTIVITY STRATEGIES:
+[Map connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#map-connectivity-management)
+
+[Events connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#events-connectivity-management)
+
+[Walking Points connectivity management:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-connectivity-management)
+
+Sprint 4:
+Tutors connectivity Implemented in the same manner as events.
 
 ### LOCAL STORAGE STRATEGIES:
+
+[Walking Points Local Storage:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#walking-points-local-storage)
+
 ### CONCURRENCY/MULTITHREADING:
+
+[Corutines and asynchronous functions:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#corutines-and-asynchronous-functions)
+
 ### CACHING STRATEGIES:
+[Events Feed Cache:](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/wiki/Sprint-3#events-feed-cache)
+Sprint 4:
+Tutors cache Implemented in the same manner as events.
