@@ -20,6 +20,8 @@ and finally use the profiling tool again to test the modified features.
 ### 3.1 Profiling before Optimizations:
 #### 3.1.1 Tutor Search and Information Profiling:
 ![Imagen de WhatsApp 2023-12-04 a las 18 56 19_18f5161f](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/b3d94f85-3d7b-42ea-92d9-abde0e50c8e8)
+#### 3.1.1 Events Feed ,Search and Details Profiling:
+![imagen](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/5af6a6d2-4165-4d1b-b217-17fc2309927b)
 
 ### 3.2 First Optimization: 
 #### 3.2.1 Tutor search and Information Profiling cache Implementation:
