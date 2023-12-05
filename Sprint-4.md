@@ -76,7 +76,9 @@ When it comes to caching, it's crucial to be mindful of how resources are utiliz
 
 * **Optimized User Experience**: The combination of local storage and persistence enhances the overall user experience by ensuring that images are available quickly and consistently.
 
-We use the glide cache in the recycle (carrousel) view of the places of interest the user can navigate to:
+We use the glide cache in the recycle (carrousel) view of the places of interest the user can navigate to. The following is an example of the image being cached with glide in the Map View:
+
+<img width="388" alt="Captura de pantalla 2023-12-04 a la(s) 8 33 18 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/f370fa99-544f-4264-8be4-830bec16e6a9">
 
 The glide implementation cache is done in the `onBindViewHolder` function of the `RVAAdapter`:
 
