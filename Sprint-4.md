@@ -120,4 +120,31 @@ The guidance included suggestions such as checking network settings, switching t
 ## 6. Ethical Component
 https://www.youtube.com/watch?v=u50D10MVa0Q
 
+## 7.FUNCTIONALITIES AND DETAILS OF EACH SPRINT UNTIL NOW
 
+### Features:
+Sprint 2:
+a. functionality that uses at least one sensor in the phone: Points
+b. functionality that answers type 2 questions: Events
+c. functionality that is context aware: Tutors
+e. functionality that allows users authentication: Login
+d. functionality that is considered smart features: Energy efficient
+f. functionality that uses external services. (One functionality different from authentication should be connected to the backend): Map
+Sprint 3:
+
+Sprint 4:
+
+### BQs:
+Sprint 2:
+1. How long does it take for the user to specify the destination spot?
+2. What are the favorite features of the users?
+3. How much time does it take to register in the app?
+4. How much time does it take to publish something?
+Sprint 3:
+Sprint 4:
+
+### EVENTUAL CONNECTIVITY STRATEGIES:
+
+### LOCAL STORAGE STRATEGIES:
+### CONCURRENCY/MULTITHREADING:
+### CACHING STRATEGIES:
