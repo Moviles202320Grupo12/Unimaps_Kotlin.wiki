@@ -18,7 +18,7 @@ the app. For this you have to first evaluate the performance using the profiling
 before the micro-optimization implementation, then implement the optimization,
 and finally use the profiling tool again to test the modified features.
 ### 3.1 Profiling before Optimizations:
-#### 3.1.1 Tutor search and Information Profiling:
+#### 3.1.1 Tutor Search and Information Profiling:
 ![Imagen de WhatsApp 2023-12-04 a las 18 56 19_18f5161f](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/b3d94f85-3d7b-42ea-92d9-abde0e50c8e8)
 
 ### 3.2 First Optimization: 
@@ -36,7 +36,7 @@ To determine the time it takes for a user to register in the application, we cal
 **Calculation of initial time in milliseconds:** This is done at the start-up of the activity: 
 <img width="447" alt="Captura de pantalla 2023-12-04 a la(s) 6 57 25 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/af35b239-c509-4d81-b2ca-ebc771c1d354">
 
-**Calculation of final time in milliseconds:** This is done in the final stage of the registration activity when the activity is finish after a successful registration: 
+**Calculation of final time in milliseconds:** This is done in the final stage of the registration activity when the activity is finished after a successful registration: 
 <img width="505" alt="Captura de pantalla 2023-12-04 a la(s) 6 55 57 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/12095376-0e2b-4c35-8c04-92f7046d9c29">
 
 After this, we store the time value in FireStore:
@@ -58,10 +58,31 @@ We can conclude from the graph that the vast majority of users take around 10 se
 
 ## 5. New Features
 
-### 5.1 New Maps implementation: Waze integration:
+### 5.1 New Maps implementation: Third-Party Navigation App
+
+In recent sprints, our map functionality primarily relied on a Google Maps plugin with a search feature. However, we've recognized that this approach may not be as user-friendly as we envision. Particularly for newcomers, search results may not always align with their expectations, and they might not be familiar with specific building names. As a solution, we've decided to introduce an interactive map that provides users with visual representations of each building through photos, along with their respective locations. When users decide on a particular building to visit, the app seamlessly guides them to the destination using the optimal route from Waze or Google Maps, an external navigation service. This way, we leverage the strengths of both Google Maps and Waze, offering users the best of both worlds.
+
+<img width="846" alt="Captura de pantalla 2023-12-04 a la(s) 8 02 24 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/01872132-d7bd-4279-b7b2-41d287d95836">
 
 #### 5.1.1 QA #1: Cache Management:
 
+When it comes to caching, it's crucial to be mindful of how resources are utilized, especially in this function. An effective approach to managing cache usage is to optimize its consumption, particularly when dealing with images. Therefore, we use Glide to cache the images present in the places of interest and reduce the loading time. Specifically in Glide, we used a disk caching mechanism, that involves storing images on the device's local storage (disk). This caching strategy is crucial for improving performance and user experience in Android applications, particularly in scenarios where network bandwidth is limited or the user is offline. The impacts on performance are:
+
+* **Faster Loading Times**: Disk caching contributes to faster loading times for images since they can be retrieved locally rather than fetching them over the network.
+
+* **Offline Access**: Cached images can be accessed even when the device is offline, providing a seamless experience to users without requiring a network connection.
+
+* **Reduced Bandwidth Usage**: By serving images from the local cache, disk caching minimizes the consumption of network bandwidth, which is particularly beneficial for users on limited data plans.
+
+* **Optimized User Experience**: The combination of local storage and persistence enhances the overall user experience by ensuring that images are available quickly and consistently.
+
+We use the glide cache in the recycle (carrousel) view of the places of interest the user can navigate to:
+
+The glide implementation cache is done in the `onBindViewHolder` function of the `RVAAdapter`:
+
+<img width="627" alt="Captura de pantalla 2023-12-04 a la(s) 8 16 57 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/d11124a3-84e7-4d3b-9c5a-6829e27a9a4c">
+
+As we can see in the image, the Glide library uses the DiskCacheStrategy. All strategies to enhance performance.
 
 #### 5.2.2 QA #2: Eventual Connectivity:
 
