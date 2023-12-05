@@ -65,8 +65,11 @@ The data was directly extracted from FireStore and analyzed in the following Pyh
 
 ### 2. What are the tutors most searched for by users?
 
+To determine the interaction of users with the tutor view and how do they interact with existing tutors, we created various counter that are activated when a search tutor is interacted with.
+
 ![Imagen de WhatsApp 2023-12-04 a las 23 00 39_db3d7cb1](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/c66107d2-3ab8-4ad9-baf8-8fcb733b4fc3)
 
+With this data , is possible to infer which tutors are the most sought after and why.
 ### 3. What kind of events are the most selected by users?
 ![Imagen de WhatsApp 2023-12-04 a las 21 30 20_4fa27169](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/fe8b3bff-c55a-4ef9-be14-6885af6c8386)
 
@@ -86,6 +89,13 @@ In recent sprints, our map functionality primarily relied on a Google Maps plugi
 
 In addition of introducing the capability to register in the events that are shown, a new feature to see the most popular events according to the inscriptions made by user shown in a new view.This way we can visualize the interest of the users in way that they can also interact with the data in real time.
 ![Imagen de WhatsApp 2023-12-04 a las 21 06 56_7ff4558e](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/d5f7decb-2615-477b-8b05-a88639310644)
+
+### 5.3 Whatsapp connection:
+As said in the previous Vica Voce, we implemented the capability to open a chat with the tutor , the user wants to have tutoring with. In this instance we made so with the phone of the registed tutor , the user could open a direct chat throught whatsapp.
+
+### 5.4 FingerPrint Log In:
+As an additional use of the sensors of the phone that are already being use by the app and to allow a variety of ways of login for the user, we implemented a fingerprint login through the use of a fingerprint scanner. 
+![Imagen de WhatsApp 2023-12-04 a las 23 39 21_2bd76507](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/bbad3108-14bc-4359-bab5-419bd1507879)
 
 #### 5.1.1 QA #1: Cache Management:
 
