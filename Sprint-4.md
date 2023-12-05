@@ -114,3 +114,7 @@ Beyond just alerting users about connectivity problems, the implemented signs al
 
 The guidance included suggestions such as checking network settings, switching to a more stable network, or trying again later when the connection is more reliable. By adopting this comprehensive approach, the application ensured not only user awareness but also empowered users to take informed actions to optimize their connectivity and improve their interaction with the app.
 
+## 6. Ethical Component
+https://www.youtube.com/watch?v=u50D10MVa0Q
+
+
