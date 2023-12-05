@@ -51,6 +51,10 @@ We can see the result of the analysis in the following chart:
 
 We can conclude from the graph that the vast majority of users take around 10 seconds to register, which is a good time. This indicates that registration is not an activity that complicates users much. 
 
+The data was directly extracted from FireStore and analyzed in the following Pyhton Script to generate the graph:
+
+<img width="706" alt="Captura de pantalla 2023-12-04 a la(s) 9 09 49 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/ecb08449-c2a2-4f42-9ec7-c2c1df265557">
+
 ### 2. What are the tutors most searched for by users?
 
 ### 3. What kind of events are the most selected by users?
