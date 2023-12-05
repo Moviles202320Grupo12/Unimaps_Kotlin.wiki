@@ -87,6 +87,16 @@ The glide implementation cache is done in the `onBindViewHolder` function of the
 As we can see in the image, the Glide library uses the DiskCacheStrategy. All strategies to enhance performance.
 
 #### 5.2.2 QA #2: Eventual Connectivity:
+I enhanced user awareness of internet connectivity in the application by implementing effective management techniques. These techniques primarily involve using signs or banners to indicate potential disruptions and deficiencies in content display due to connectivity issues. The design of these visual cues aims to promptly inform users about any connectivity problems that could affect the seamless display of content.
 
+To achieve this, I incorporated banners or messages that dynamically appeared when the application detected suboptimal connectivity. These visual alerts served as notifications to users, signaling issues such as slow, intermittent, or complete absence of internet connectivity. By providing these alerts, users were made aware that their content viewing experience might be impacted. This functionality was implemented in the Map Fragment, as we can in the following Image:
+
+<img width="784" alt="Captura de pantalla 2023-12-04 a la(s) 8 54 11 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/395eb133-447a-4305-a97a-224a8a047e7a">
+
+Beyond just alerting users about connectivity problems, the implemented signs also offered valuable information on potential solutions or actions users could take to improve their connection. This proactive communication strategy went beyond merely informing users about the current connection status; it guided them on practical steps to handle the situation and enhance their overall experience within the application.
+
+<img width="397" alt="Captura de pantalla 2023-12-04 a la(s) 8 52 04 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/445d5491-9bde-4dcf-838b-52afd3b361fd">
+
+The guidance included suggestions such as checking network settings, switching to a more stable network, or trying again later when the connection is more reliable. By adopting this comprehensive approach, the application ensured not only user awareness but also empowered users to take informed actions to optimize their connectivity and improve their interaction with the app.
 
 
