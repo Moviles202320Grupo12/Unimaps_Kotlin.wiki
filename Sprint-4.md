@@ -15,6 +15,7 @@ That said, and thinking that we have different clients and users, we think that 
 the app. For this you have to first evaluate the performance using the profiling tool
 before the micro-optimization implementation, then implement the optimization,
 and finally use the profiling tool again to test the modified features.
+### 3.1 Profiling before Optimizations:
 #### 3.1.1 Tutor search and Information Profiling:
 ![Imagen de WhatsApp 2023-12-04 a las 18 56 19_18f5161f](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/60269766/b3d94f85-3d7b-42ea-92d9-abde0e50c8e8)
 
