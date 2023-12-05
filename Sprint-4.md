@@ -26,12 +26,12 @@ and finally use the profiling tool again to test the modified features.
 
 ### 1. How much time does the user take to register for the application?
 
-To determine the time it takes for a user to register in the application, we calculate the time in milliseconds before registration and after the registration. When the Android activity is finished is taken to calculate the total time:
+To determine the time it takes for a user to register in the application, we calculate the time in milliseconds before registration and after a succesfull registration. When the Android activity is finished is taken to calculate the total time:
 
 **Calculation of initial time in milliseconds:** This is done at the start-up of the activity: 
 <img width="447" alt="Captura de pantalla 2023-12-04 a la(s) 6 57 25 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/af35b239-c509-4d81-b2ca-ebc771c1d354">
 
-**Calculation of final time in milliseconds:** This is done in the final stage of the registration activity when the activity is finish after a successful registration: 
+**Calculation of final time in milliseconds:** This is done in the final stage of the registration activity when the activity is finished after a successful registration: 
 <img width="505" alt="Captura de pantalla 2023-12-04 a la(s) 6 55 57 p  m" src="https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/12095376-0e2b-4c35-8c04-92f7046d9c29">
 
 After this, we store the time value in FireStore:
@@ -44,7 +44,7 @@ We can see the result of the analysis in the following chart:
 
 ![Figure_1](https://github.com/Moviles202320Grupo12/Unimaps_Kotlin/assets/69610038/0075f1c1-f871-46fa-b33f-58035a115799)
 
-We can conclude from the graph that the vast majority of users take around 10 seconds to register, which is a good time. This indicates that registration is not an activity that complicates users much. 
+We can conclude from the graph that the vast majority of users take less than 10 seconds to register, which is a good time. This indicates that registration is not an activity that complicates users much. 
 
 ### 2. What are the tutors most searched for by users?
 
